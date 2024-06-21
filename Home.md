@@ -1,5 +1,9 @@
 # Welcome to the GH4W-lab6-mod6 wiki!
-
+------------------------------------
+imagem login 2FA
+------------------------------------
+https://github.com/YeddaMC/GH4W-lab6-mod6/issues/1#issue-2367108935
+-----------------------------------
 ## Atividade Módulo 6
 ### Laboratório
 ###  – Módulo 6: Privacy, Security, and Administration 
